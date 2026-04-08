@@ -7,10 +7,6 @@ animated system model from:
 > *Micro-Doppler Shift and Its Estimation in Rotary-Wing UAV Sub-6 GHz Communications.*
 > IEEE Wireless Communications Letters, 10(10), 2185–2189.
 > https://doi.org/10.1109/LWC.2021.3095898
-
-Advisor: Prof. **Li-Chun Wang**, NYCU
-Author:  **Timothius Victorio Yasin**, NYCU EECS
-
 ---
 
 ## Repository Structure
@@ -155,19 +151,6 @@ At (f_s=60kSPS, SNR=40dB, RL=5dB): bound → **18.83 Hz** (1.95% of |f_D|_max).
 | matplotlib | ≥ 3.7         | Dark-theme plotting (Agg)     |
 
 No GPU required. HTML animation requires no Python at all.
-
----
-
-## Relation to NMPC Thesis and FLAME Paper
-
-This package implements the **physical channel layer** that both:
-
-- **T1 (NMPC Thesis)**: assumes ideal channels for inter-UAV state feedback;
-  micro-Doppler is an unmodeled disturbance that perturbs state estimates.
-- **F1 (FLAME Paper)**: uses a simplified scalar channel gain g_i;
-  the Rician + micro-Doppler model gives a physically-grounded g_i.
-
-See `../summary-papers-nmpc-rician-microdoppler.md` for the full synthesis.
 
 ---
 
