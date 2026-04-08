@@ -21,10 +21,6 @@ Micro-Doppler-Shift_Rotary-Wing-UAV_Sub6G/
     ├── microdoppler_results.png
     └── microdoppler_estimation_results.png
 ```
-
-**Style** mirrors `aiwireless-535100/Chapter_2_Statistical_Analysis_Rician_Fading/`
-(dark theme, typed functions, eq. references, 150 DPI PNG output).
-
 ---
 
 ## Quick Start
